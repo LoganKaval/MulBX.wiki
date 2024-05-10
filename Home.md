@@ -1,1 +1,3 @@
-Welcome to the MulBX wiki!
+This is the MulBX Wiki Page! 
+
+     MulBX is a Linux Distribution and it is Community Ran. The Main Goals of the Distro is to Have a Fully Functional Desktop with a Preconfigured Window Manager. The Main Reason I Decided to Make MulBX was Because I was Tired of Constantly Copying Configuration Files. In the Future We Are Planning to Maybe Use Hyprland Instead of XMonad, But This is not a Promise. We Have Been Slowly and Steadly Building all the Necessary Files for the Wayland Based Window Manager. 
